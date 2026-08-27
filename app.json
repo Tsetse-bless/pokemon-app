@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Pokemon Browser",
+    "slug": "pokemon-browser",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/image-11.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/image-11.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/image-11.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/image-11.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
